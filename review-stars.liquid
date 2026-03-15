@@ -1,0 +1,11 @@
+<div class="review-stars">
+  {% for i in (1..5) %}
+    {% if rating >= i %}
+      <span class="star filled">⭐</span>
+    {% else %}
+      <span class="star">☆</span>
+    {% endif %}
+  {% endfor %}
+  {% if rating %}<span class="rating-score">({{ rating }}/5)</span>{% endif %}
+</div>
+
